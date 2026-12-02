@@ -1,7 +1,7 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
         # TC: O(N)
-        # SC: O(N)
+        # SC: O(1)
 
         if len(prices) < 2: return 0
         total = 0
