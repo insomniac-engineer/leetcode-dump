@@ -39,6 +39,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0020-valid-parentheses/) | Easy |
 | [0143-reorder-list](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0143-reorder-list/) | Medium |
 | [0739-daily-temperatures](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0853-car-fleet/) | Medium |
@@ -81,6 +82,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0020-valid-parentheses](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0076-minimum-window-substring/) | Hard |
 | [0242-valid-anagram](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0242-valid-anagram/) | Easy |
@@ -214,4 +216,8 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
