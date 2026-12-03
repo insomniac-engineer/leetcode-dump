@@ -64,6 +64,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | ------- | ------- |
 | [0001-two-sum](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0013-roman-to-integer](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0013-roman-to-integer/) | Easy |
 | [0036-valid-sudoku](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0076-minimum-window-substring/) | Hard |
@@ -82,6 +83,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0013-roman-to-integer](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0076-minimum-window-substring/) | Hard |
@@ -179,6 +181,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0013-roman-to-integer/) | Easy |
 | [0268-missing-number](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0268-missing-number/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/insomniac-engineer/leetcode-dump/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 ## Counting Sort
