@@ -88,6 +88,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | [0049-group-anagrams](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0076-minimum-window-substring/) | Hard |
 | [0242-valid-anagram](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0242-valid-anagram/) | Easy |
+| [0412-fizz-buzz](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0412-fizz-buzz/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0567-permutation-in-string/) | Medium |
 ## Sliding Window
@@ -183,6 +184,7 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | [0009-palindrome-number](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0013-roman-to-integer/) | Easy |
 | [0268-missing-number](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0268-missing-number/) | Easy |
+| [0412-fizz-buzz](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0412-fizz-buzz/) | Easy |
 | [1266-minimum-time-visiting-all-points](https://github.com/insomniac-engineer/leetcode-dump/tree/main/1266-minimum-time-visiting-all-points/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -223,4 +225,8 @@ Do not edit this repo by hand. Treat it as an append-only inbox.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0020-valid-parentheses/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/insomniac-engineer/leetcode-dump/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
